@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211330-945F-EveryTailMaximumOfNewDistinctPrimeCountsTendsToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "16214f0bad6a18b48603e91bfd2f994e5618b7968d8fbddc5c97fd777ca4329b",
+      "source": {
+        "revision": "862aa1b9bc0e88f0f6e744777b134f9bf2a96cc4",
+        "path": "README.md",
+        "sha256": "86b58b3096da78476c00ddc90f3ee3e5d78b5025d12c4e99637ea9a0a530fe34",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 428, the displayed limit following the definition of the maximum from a fixed offset, including the words “for every” after the display.",
+        "prior_credit": "Erdős and Selfridge proposed the limit for every fixed initial offset. They proved a lower bound above one, with seven exceptions, when the initial offset is zero."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed $\\ell\\ge 0$, does $v_\\ell(n)\\to+\\infty$ as $n\\to\\infty$?",
+          "title": "Divergence of the maximum number of new prime factors from each fixed offset",
+          "value": "Each initial offset is chosen before the threshold for the starting integer."
+        },
+        "zh": {
+          "statement": "对每个固定的 $\\ell\\ge 0$，当 $n\\to\\infty$ 时是否都有 $v_\\ell(n)\\to+\\infty$？",
+          "title": "从任意固定偏移量起的新出现素因子数最大值趋于无穷",
+          "value": "命题先给定起始偏移量，再确定起点充分大所需的阈值。"
+        }
+      }
+    }
+  }
 }
